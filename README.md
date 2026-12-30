@@ -1,6 +1,12 @@
 <h1 align="center">Hi 👋 I'm Harshita</h1>
 
 <p align="center">
+  <a href="https://harshita2234.github.io"><img src="tv.webp" width="100%" alt="A retro television that spins and changes its look for each of my projects. Click it to open my website." /></a>
+</p>
+
+<h3 align="center">📺 <a href="https://harshita2234.github.io">Come on in: harshita2234.github.io</a></h3>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Software+Developer;ML+Enthusiast;Always+Open+to+Learn+New+Tech" alt="Typing intro" />
 </p>
 
@@ -11,16 +17,6 @@
 - 🤝 **Playstyle:** great in a team, just as great flying solo
 - 🎯 **Win condition:** high-quality results, because I'm a bit of a perfectionist
 - 🎨 **Off-duty skills:** drawing and singing, currently hunting for a new drawing style to learn
-
----
-
-## 📊 Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshita2234&theme=dracula&show_icons=true&hide_border=true&count_private=true" alt="harshita2234's Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshita2234&theme=dracula&show_icons=true&hide_border=true&layout=compact" alt="harshita2234's Top Languages" />
-</p>
 
 ---
 
@@ -72,11 +68,3 @@
 ![Shell Scripting](https://img.shields.io/badge/-Shell_Scripting-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Packet Tracer](https://img.shields.io/badge/-Packet_Tracer-FFA500?style=flat-square&logo=cisco&logoColor=white)
 ![Network Protocols](https://img.shields.io/badge/-Network_Protocols-007ACC?style=flat-square)
-
----
-
-<p align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=harshita2234&label=Profile%20Views&color=0&icon=1&pretty=false" alt="Profile views" />
-  </a>
-</p>
