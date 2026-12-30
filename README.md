@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋 I'm Harshita</h1>
 
 <p align="center">
-  <a href="https://harshita2234.github.io"><img src="tv.webp" width="100%" alt="A retro television that spins and changes its look for each of my projects. Click it to open my website." /></a>
+  <a href="https://harshita2234.github.io/my-portfolio/"><img src="tv.webp" width="100%" alt="A retro television that spins and changes its look for each of my projects. Click it to open my website." /></a>
 </p>
 
-<h3 align="center">📺 <a href="https://harshita2234.github.io">Come on in: harshita2234.github.io</a></h3>
+<h3 align="center">📺 <a href="https://harshita2234.github.io/my-portfolio/">Come on in: harshita2234.github.io/my-portfolio</a></h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Software+Developer;ML+Enthusiast;Always+Open+to+Learn+New+Tech" alt="Typing intro" />
